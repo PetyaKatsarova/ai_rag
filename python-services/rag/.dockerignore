@@ -1,0 +1,6 @@
+.env
+.env.*
+__pycache__/
+*.md
+tests/
+theory/
