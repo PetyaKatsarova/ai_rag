@@ -1,5 +1,6 @@
 *This project has been created as part of the 42 curriculum by diwang, eandela, pekatsar, and nmattos-.*
-My contribution is only the ai modules and the front end for it. The app module has a few bugs in the execution(profile update, delete comments, user interface is not the best experience). However, it is funcitonal and my focus here was to learn by doing: the 3 ai modules(in go and python).
+
+The app module has a few bugs in the execution(profile update, delete comments, ux could be done nicer, etc). Python tests are not yet updated. It is funcitonal. My contribution(pekatsar): the ai modules, front end for it and services architecture(docker-compose.yml): those are fully functional and working well. Here is the work history: https://github.com/team-transendance-42/42overflow
 
 # TRANSCENDENCE - 42OVERFLOW
 
